@@ -1,225 +1,88 @@
-<div align="center">   
-
-# 👨‍💻 Mohd Sajid Jafri
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Blockchain+Enthusiast;AI+Explorer;Building+the+Future+🚀)](https://git.io/typing-svg)
+[![Mohd Sajid Jafri — Full-stack developer](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/share.png)](https://mohdsajidjafriportfoliowebsite.vercel.app/)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MohdSajidJafri&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/MohdSajidJafri?label=Followers&style=social" alt="followers" />
+  <strong>Final-year CSE student at Integral University · Lucknow, India</strong><br>
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/">Portfolio</a> ·
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/resume/public-cv.pdf">Résumé</a> ·
+  <a href="https://www.linkedin.com/in/mohdsajidjafri/">LinkedIn</a> ·
+  <a href="mailto:sajidjafri86@gmail.com">Email</a>
 </p>
 
-### 🎓 Pre-Final Year CSE Student @ Integral University
-### 💡 Transforming Ideas into Reality through Code
+# Three ways to read 323
 
-</div>
+I’m Sajid. My favourite part of building software is when someone asks, *“Wait, what happens if…?”*
 
----
+## `Line 323` · [WatchSync](https://github.com/MohdSajidJafri/Web3Task)
 
-## 🚀 About Me
+**You hit pause once. Why does the server hear it twice?**
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+We’re watching YouTube together. We can both control playback, but only you click pause. Here’s what happens if I delete line 323.
 
-🔭 Currently working on **Full Stack Web Applications** and exploring **Web3 technologies**
-
-🌱 Learning **Blockchain Development** and **Advanced AI/ML** techniques
-
-👯 Looking to collaborate on **Open Source Projects** and **Innovative Startups**
-
-💬 Ask me about **React, Node.js, PostgreSQL, Python**
-
-⚡ Fun fact: I debug with console.log() and I'm not ashamed! 🐛
-
-🎯 2025 Goals: Contribute to major open source projects & build production-ready dApps
-
-📍 Based in **India** | Always open to interesting conversations and collaboration
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-</div>
-
----
-
-## 🌟 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏠 Hostel-Connect
-[![Repo](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/MohdSajidJafri/Hostel-Connect)
-
-A social networking platform designed to bridge the gap between hostel residents, fostering meaningful connections between seniors and juniors.
-
-**Tech:** React.js • Node.js • PostgreSQL
-
-</td>
-<td width="50%">
-
-### 💰 FinSight AI
-[![Repo](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/MohdSajidJafri/FinSight)
-
-Advanced personal finance management application with AI-powered insights, expense tracking, and visual analytics for smarter financial decisions.
-
-**Tech:** React.js • AI/ML • Data Visualization
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📝 Blog API
-[![Repo](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/MohdSajidJafri/Blog-API-Project)
-
-RESTful API with full CRUD operations for blog management, featuring robust PostgreSQL database integration and scalable architecture.
-
-**Tech:** Node.js • Express.js • PostgreSQL
-
-</td>
-<td width="50%">
-
-### 🚀 More Projects Coming Soon...
-![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)
-
-Always building something new! Check back regularly for updates.
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MohdSajidJafri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=MohdSajidJafri&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF"/>
-
-</div>
-
-<div align="center">
-  
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdSajidJafri&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
-
-</div>
-
----
-
-## 🏆 Achievements & Stats
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=MohdSajidJafri&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-
-</div>
-
-<div align="center">
-
-![Commits Badge](https://img.shields.io/badge/Total%20Commits-500+-brightgreen?style=for-the-badge&logo=git&logoColor=white)
-![PRs Badge](https://img.shields.io/badge/Pull%20Requests-50+-blue?style=for-the-badge&logo=github&logoColor=white)
-![Issues Badge](https://img.shields.io/badge/Issues%20Resolved-30+-red?style=for-the-badge&logo=github&logoColor=white)
-![Stars Badge](https://img.shields.io/badge/Total%20Stars-100+-yellow?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MohdSajidJafri&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ff6b6b&area=true&hide_border=true&height=300&custom_title=Contribution%20Activity%20Graph&theme=github-compact)
-
-</div>
-
-<div align="center">
-
-### 📊 Coding Activity Breakdown
-
-<!--START_SECTION:waka-->
 ```text
-JavaScript   12 hrs 45 mins  ████████████░░░░░░░░░░░░   48.32 %
-Python       6 hrs 30 mins   ██████░░░░░░░░░░░░░░░░░░   24.63 %
-React        4 hrs 15 mins   ████░░░░░░░░░░░░░░░░░░░░   16.12 %
-SQL          1 hr 45 mins    █░░░░░░░░░░░░░░░░░░░░░░░   06.65 %
-Other        1 hr 10 mins    █░░░░░░░░░░░░░░░░░░░░░░░   04.28 %
+You ─ pause ─▶ Server
+Me  ◀─ sync ── Server
+Me  ─ pause ─▶ Server  ← why?
 ```
-<!--END_SECTION:waka-->
 
-</div>
+<details>
+<summary><strong>Restore line 323</strong></summary>
+
+When my browser applies your pause, YouTube fires the same event it would if I’d clicked the button myself. Without this check, my browser sends your pause straight back.
+
+```diff
++ if (isProgrammaticUpdateRef.current) return;
+```
+
+I set the flag before updating the player and clear it 600 ms later. During that window, the player still pauses, but the callback stays quiet.
+
+[See line 323](https://github.com/MohdSajidJafri/Web3Task/blob/b7207d33c5faf06a2b6ed779c98bd39868d4176a/client/src/components/YouTubePlayer.tsx#L323) · [See the timer](https://github.com/MohdSajidJafri/Web3Task/blob/b7207d33c5faf06a2b6ed779c98bd39868d4176a/client/src/components/YouTubePlayer.tsx#L251-L269)
+
+![WatchSync’s shared player, queue and live chat](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/watchsync/showcase-600.webp)
+
+</details>
+
+[Live app](https://web3-task-mu.vercel.app/) · `TypeScript` `Node.js` `Socket.IO`
+
+## `Room 323` · [Hostel Connect](https://github.com/MohdSajidJafri/Hostel-Connect)
+
+**“The senior who helped me with React lives in 323. What was his name?”**
+
+<details>
+<summary><strong>Search without a name</strong></summary>
+
+Type `323` into the resident directory. If you remember the skill better than the room, try `React` and filter by year. Open a matching profile and send a message.
+
+I put names, skills and room numbers in the same search box because sometimes you remember the door better than the name.
+
+[Read the search logic](https://github.com/MohdSajidJafri/Hostel-Connect/blob/79944998f171e838060b6c6c0187856670ec4516/src/pages/Search.tsx#L98-L120)
+
+![Hostel Connect’s directory and resident profiles](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/hostel-connect/showcase-600.webp)
+
+</details>
+
+[Live app](https://hostel-connect-mauve.vercel.app/) · `React` `Supabase` `PostgreSQL`
+
+## `₹323` · [FinSight](https://github.com/MohdSajidJafri/FinSight)
+
+**You budget ₹323 for coffee and haven’t logged a single cup. What does FinSight predict?**
+
+<details>
+<summary><strong>₹0, ₹323 or no forecast at all?</strong></summary>
+
+**₹323.** An empty transaction history could just mean you signed up this morning. FinSight uses your budget as a first estimate and assigns it a fixed 35% confidence score.
+
+If you have neither a budget nor past purchases, it leaves coffee out of the forecast.
+
+[Follow the fallback in code](https://github.com/MohdSajidJafri/FinSight/blob/92f93de84609d05e86c208637c455b8735f787f6/server/services/predictionService.js#L88-L110)
+
+![FinSight’s spending dashboard with sample data](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/finsight-ai/showcase-600.webp)
+
+</details>
+
+[Live app](https://fin-sight-kappa.vercel.app/login) · `React` `Express` `MongoDB` `Python`
 
 ---
 
-## 📫 Let's Connect
+**Back to line 323.** I ignore player events for 600 ms after a sync. How would you let a genuine click through in that window?
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/your-handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://your-portfolio.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Random Dev Quote
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-
-**"Code is like humor. When you have to explain it, it's bad!" – Cory House** 💻✨
-
-### Show some ❤️ by starring repositories you find interesting!
-
-</div>
+[Send me your take](mailto:sajidjafri86@gmail.com?subject=About%20line%20323) · [More projects](https://github.com/MohdSajidJafri?tab=repositories)
