@@ -1,88 +1,77 @@
-[![Mohd Sajid Jafri — Full-stack developer](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/share.png)](https://mohdsajidjafriportfoliowebsite.vercel.app/)
+<h1 align="center">Mohd Sajid Jafri</h1>
 
 <p align="center">
-  <strong>Final-year CSE student at Integral University · Lucknow, India</strong><br>
-  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/">Portfolio</a> ·
-  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/resume/public-cv.pdf">Résumé</a> ·
-  <a href="https://www.linkedin.com/in/mohdsajidjafri/">LinkedIn</a> ·
+  <strong>Full-stack developer · Lucknow, India</strong><br>
+  Final-year CSE student at Integral University
+</p>
+
+<p align="center">
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/resume/public-cv.pdf">Résumé</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/mohdsajidjafri/">LinkedIn</a> &nbsp; / &nbsp;
   <a href="mailto:sajidjafri86@gmail.com">Email</a>
 </p>
 
-# Three ways to read 323
+<p align="center">
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/work/watchsync"><img width="18%" alt="WatchSync" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/art/base-432.webp"></a>
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/work/hostel-connect"><img width="18%" alt="Hostel Connect" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/art/bridge-432.webp"></a>
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/work/content-pipeline"><img width="20%" alt="AI Content Pipeline" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/art/rotor-432.webp"></a>
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/work/finsight-ai"><img width="18%" alt="FinSight" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/art/iris-432.webp"></a>
+  <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/work/writify"><img width="18%" alt="Writify" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/art/shell-432.webp"></a>
+</p>
 
-I’m Sajid. My favourite part of building software is when someone asks, *“Wait, what happens if…?”*
+<p align="center">
+  <em>Each part opens a project. <a href="https://mohdsajidjafriportfoliowebsite.vercel.app/">See how they fit together →</a></em>
+</p>
 
-## `Line 323` · [WatchSync](https://github.com/MohdSajidJafri/Web3Task)
+## Selected work
 
-**You hit pause once. Why does the server hear it twice?**
+In 2024, I wired seven keys to a drum kit in JavaScript. These days, I’m making one play button work across a roomful of browsers.
 
-We’re watching YouTube together. We can both control playback, but only you click pause. Here’s what happens if I delete line 323.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://web3-task-mu.vercel.app/"><img width="100%" alt="WatchSync watch party" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/watchsync/showcase-600.webp"></a>
+<h3>WatchSync</h3>
+<p>Watch YouTube together. I built the sync logic that keeps viewers in step when someone pauses, skips or joins late.</p>
+<a href="https://web3-task-mu.vercel.app/">Start a party</a> · <a href="https://github.com/MohdSajidJafri/Web3Task">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://hostel-connect-mauve.vercel.app/"><img width="100%" alt="Hostel Connect directory" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/hostel-connect/showcase-600.webp"></a>
+<h3>Hostel Connect</h3>
+<p>Find a senior who knows React or a teammate for a hackathon. Go straight from a search result to a conversation.</p>
+<a href="https://hostel-connect-mauve.vercel.app/">Explore</a> · <a href="https://github.com/MohdSajidJafri/Hostel-Connect">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fin-sight-kappa.vercel.app/login"><img width="100%" alt="FinSight dashboard with sample data" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/finsight-ai/showcase-600.webp"></a>
+<h3>FinSight</h3>
+<p>See where your money went and forecast next month’s spending. A local model takes over if the prediction service goes offline.</p>
+<a href="https://fin-sight-kappa.vercel.app/login">Open app</a> · <a href="https://github.com/MohdSajidJafri/FinSight">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://writify-app-huxg.vercel.app/"><img width="100%" alt="Writify marketplace" src="https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/writify/showcase-600.webp"></a>
+<h3>Writify</h3>
+<p>A campus marketplace I built with Abrar Husain. I built the student and writer interfaces and helped test the app.</p>
+<a href="https://writify-app-huxg.vercel.app/">Explore</a> · <a href="https://github.com/Abrar-Husain-870/WritifyApp">Code</a>
+</td>
+</tr>
+</table>
 
-```text
-You ─ pause ─▶ Server
-Me  ◀─ sync ── Server
-Me  ─ pause ─▶ Server  ← why?
-```
+**Behind the scenes** · I also built a [Python video pipeline](https://mohdsajidjafriportfoliowebsite.vercel.app/work/content-pipeline) that cuts footage into scenes, generates narration and times each caption to the spoken word.
 
-<details>
-<summary><strong>Restore line 323</strong></summary>
-
-When my browser applies your pause, YouTube fires the same event it would if I’d clicked the button myself. Without this check, my browser sends your pause straight back.
-
-```diff
-+ if (isProgrammaticUpdateRef.current) return;
-```
-
-I set the flag before updating the player and clear it 600 ms later. During that window, the player still pauses, but the callback stays quiet.
-
-[See line 323](https://github.com/MohdSajidJafri/Web3Task/blob/b7207d33c5faf06a2b6ed779c98bd39868d4176a/client/src/components/YouTubePlayer.tsx#L323) · [See the timer](https://github.com/MohdSajidJafri/Web3Task/blob/b7207d33c5faf06a2b6ed779c98bd39868d4176a/client/src/components/YouTubePlayer.tsx#L251-L269)
-
-![WatchSync’s shared player, queue and live chat](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/watchsync/showcase-600.webp)
-
-</details>
-
-[Live app](https://web3-task-mu.vercel.app/) · `TypeScript` `Node.js` `Socket.IO`
-
-## `Room 323` · [Hostel Connect](https://github.com/MohdSajidJafri/Hostel-Connect)
-
-**“The senior who helped me with React lives in 323. What was his name?”**
-
-<details>
-<summary><strong>Search without a name</strong></summary>
-
-Type `323` into the resident directory. If you remember the skill better than the room, try `React` and filter by year. Open a matching profile and send a message.
-
-I put names, skills and room numbers in the same search box because sometimes you remember the door better than the name.
-
-[Read the search logic](https://github.com/MohdSajidJafri/Hostel-Connect/blob/79944998f171e838060b6c6c0187856670ec4516/src/pages/Search.tsx#L98-L120)
-
-![Hostel Connect’s directory and resident profiles](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/hostel-connect/showcase-600.webp)
-
-</details>
-
-[Live app](https://hostel-connect-mauve.vercel.app/) · `React` `Supabase` `PostgreSQL`
-
-## `₹323` · [FinSight](https://github.com/MohdSajidJafri/FinSight)
-
-**You budget ₹323 for coffee and haven’t logged a single cup. What does FinSight predict?**
-
-<details>
-<summary><strong>₹0, ₹323 or no forecast at all?</strong></summary>
-
-**₹323.** An empty transaction history could just mean you signed up this morning. FinSight uses your budget as a first estimate and assigns it a fixed 35% confidence score.
-
-If you have neither a budget nor past purchases, it leaves coffee out of the forecast.
-
-[Follow the fallback in code](https://github.com/MohdSajidJafri/FinSight/blob/92f93de84609d05e86c208637c455b8735f787f6/server/services/predictionService.js#L88-L110)
-
-![FinSight’s spending dashboard with sample data](https://raw.githubusercontent.com/MohdSajidJafri/MohdSajidJafri_Portfolio_Website/main/public/projects/finsight-ai/showcase-600.webp)
-
-</details>
-
-[Live app](https://fin-sight-kappa.vercel.app/login) · `React` `Express` `MongoDB` `Python`
+<p align="center">
+  <img width="88%" src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,postgres,mongodb,supabase,git,linux&theme=dark" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Supabase, Git and Linux">
+</p>
 
 ---
 
-**Back to line 323.** I ignore player events for 600 ms after a sync. How would you let a genuine click through in that window?
-
-[Send me your take](mailto:sajidjafri86@gmail.com?subject=About%20line%20323) · [More projects](https://github.com/MohdSajidJafri?tab=repositories)
+<p align="center">
+  <strong>That drum kit still works.</strong><br>
+  <a href="https://drum-kit-topaz-nu.vercel.app/">Open it</a> and play this beat in lowercase.<br><br>
+  <kbd>L</kbd> <kbd>D</kbd> <kbd>J</kbd> <kbd>D</kbd> &nbsp;
+  <kbd>L</kbd> <kbd>L</kbd> <kbd>J</kbd> <kbd>D</kbd><br>
+  <kbd>L</kbd> <kbd>D</kbd> <kbd>J</kbd> <kbd>D</kbd> &nbsp;
+  <kbd>S</kbd> <kbd>A</kbd> <kbd>W</kbd> <kbd>K</kbd>
+</p>
